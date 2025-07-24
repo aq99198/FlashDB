@@ -1,6 +1,7 @@
 SET(FDB_SOURCES
         src/fdb.c
         src/fdb_file.c
+        src/fdb_tsdb.c
         src/fdb_kvdb.c
         src/fdb_utils.c
 )
