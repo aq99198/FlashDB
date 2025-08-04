@@ -42,9 +42,9 @@
 /* #define FDB_BIG_ENDIAN */ 
 
 /* log print macro. default EF_PRINT macro is printf() */
-/* #define FDB_PRINT(...)              my_printf(__VA_ARGS__) */
+#define FDB_PRINT(...)
 
 /* print debug information */
-#define FDB_DEBUG_ENABLE
+// #define FDB_DEBUG_ENABLE
 
 #endif /* _FDB_CFG_H_ */
